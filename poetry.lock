@@ -3880,19 +3880,19 @@ ocsp = ["cryptography (>=36.0.1)", "pyopenssl (==23.2.1)", "requests (>=2.31.0)"
 
 [[package]]
 name = "reportlab"
-version = "5.0.1"
+version = "5.2.0"
 description = "The Reportlab Toolkit"
 optional = false
-python-versions = "<4,>=3.9"
+python-versions = "<4,>=3.10"
 groups = ["main"]
 files = [
-    {file = "reportlab-5.0.1-py3-none-any.whl", hash = "sha256:1c36e6bb0e71780c72331eba60da7f602e8d4389a8723825af71342e49d791e8"},
-    {file = "reportlab-5.0.1.tar.gz", hash = "sha256:ebd13154be1c8515e665de70bd2d303ae9ddc3ef47e44afd5116441ca0283a26"},
+    {file = "reportlab-5.2.0-py3-none-any.whl", hash = "sha256:f4a845887546f3df3fe67b5efc48742daa3bf5540a756921e1e3253f0cd70629"},
+    {file = "reportlab-5.2.0.tar.gz", hash = "sha256:4bb927fdabbff6ec52d4cdf53a2668388c5a9261e509797782772c9cd25a1da2"},
 ]
 
 [package.dependencies]
 charset-normalizer = "*"
-pillow = ">=9.0.0"
+pillow = ">=13.0.0"
 
 [package.extras]
 accel = ["rl_accel (>=0.9.0,<1.1)"]
@@ -5117,4 +5117,4 @@ propcache = ">=0.2.1"
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.11,<4.0"
-content-hash = "1e1af4c108c5224aa00fafc31137812ed4e1a739e9af4dcd0aeadfd5d811e58c"
+content-hash = "74bb638d107d5c391a51eeef0d0bab8b23a11271b11a3fe462039426e4775a66"
